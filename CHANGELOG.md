@@ -2,6 +2,13 @@
 
 All notable changes to this project will be documented in this file. The format is roughly based on [Keep a Changelog], and this project tries to adheres to [Semantic Versioning]. For IRMA vs IRMA-core compatibility, please see the [version matrix](VERSION_MATRIX.md).
 
+## [0.7.4] - 2026-12-03
+
+### Fixes
+
+- Fixes error handling to be more robust to recursive failures that could hide
+  incomplete results.
+
 ## [0.7.3] - 2026-09-02
 
 ### Changes
@@ -49,6 +56,7 @@ All notable changes to this project will be documented in this file. The format 
 
 <!-- Versions -->
 
+[0.7.4]: https://github.com/CDCgov/label/compare/v0.7.3...v0.7.4
 [0.7.3]: https://github.com/CDCgov/label/compare/v0.7.2...v0.7.3
 [0.7.2]: https://github.com/CDCgov/label/compare/v0.7.1...v0.7.2
 [0.7.1]: https://github.com/CDCgov/label/compare/v0.7.0...v0.7.1

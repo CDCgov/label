@@ -7,3 +7,4 @@ tests
 LABEL_RES/training_data/meno-H1
 test*.zip
 test*.txt
+/debug
